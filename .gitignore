@@ -212,7 +212,9 @@ scripts/i18n/_pending-keys.json
 .source/
 
 # AI agent local settings and configs
-.agents/
+.agents/*
+!.agents/skills.json
+!.agents/references/
 .antigravitycli/
 /.claude/
 
